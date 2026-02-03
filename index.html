@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>💌</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Flowers will be injected here -->
+  <div id="flower-field"></div>
+
+  <div class="card" id="screen1">
+    <h1>Hi Chloe 🤍</h1>
+    <p>I made something small… but meaningful.</p>
+    <button onclick="nextScreen()">Continue</button>
+  </div>
+
+  <div class="card hidden" id="screen2">
+    <h1>Quick question 😌</h1>
+    <p>Will you be my Valentine?</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="sayYes()">Yes 💖</button>
+      <button class="no" id="noBtn">No 🙄</button>
+    </div>
+  </div>
+
+  <div class="card hidden" id="screen3">
+    <h1>YAY 🥰</h1>
+    <p>
+      I knew it.
+      <br>
+      Can’t wait to spend Valentine’s with you 🤍
+    </p>
+
+    <button class="mute" onclick="toggleMusic()">🔊 Mute</button>
+  </div>
+
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
